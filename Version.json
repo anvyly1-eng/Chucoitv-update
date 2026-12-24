@@ -1,1 +1,6 @@
-{"versionCode": 25, "versionName": "1.7.0", "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.0/ChuCoiTV.apk", "notes": "Thêm game Cờ tướng: chơi với máy 5 mức, nhạc nền, âm thanh quân cờ"}
+{
+  "versionCode": 26,
+  "versionName": "1.7.1",
+  "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.1/ChuCoiTV.apk",
+  "notes": "Thêm game Cờ tướng, mục Live, sắp xếp mục ở màn hình chính, sửa lỗi 503 mục Highlight."
+}
