@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.1/ChuCoiTV.apk",
-  "notes": "Thêm game Cờ tướng, mục Live, sắp xếp mục ở màn hình chính, sửa lỗi 503 mục Highlight."
+  "versionCode": 27,
+  "versionName": "1.7.2",
+  "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.2/ChuCoiTV.apk",
+  "notes": "Quân cờ mới, hiệu ứng đi/ăn quân, thêm nhạc nền, mục Live phát trực tiếp, sắp xếp mục ngoài màn hình chính, sửa lỗi Highlight."
 }
