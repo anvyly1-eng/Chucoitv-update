@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "1.7.4",
-  "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.4/ChuCoiTV.apk",
-  "notes": "Thêm game Tiến lên, đổi giao diện nhiều chủ đề, danh sách kênh Live/Highlight cập nhật từ GitHub."
+  "versionCode": 30,
+  "versionName": "1.7.5",
+  "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.5/ChuCoiTV.apk",
+  "notes": "Tiến lên: máy đánh chậm hơn, hiệu ứng bài, xếp bài, sửa khung chọn. Sửa lỗi Highlight."
 }
