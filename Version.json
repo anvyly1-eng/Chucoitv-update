@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "1.7.6",
-  "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.6/ChuCoiTV.apk",
-  "notes": "Sửa lỗi Highlight, báo rõ lỗi khi không tải được danh sách, danh sách kênh đọc từ GitHub bền hơn."
+  "versionCode": 33,
+  "versionName": "1.7.8",
+  "apkUrl": "https://github.com/anvyly1-eng/chucoitv-update/releases/download/v1.7.8/ChuCoiTV.apk",
+  "notes": "Mục Highlight tải nhanh hơn, tải các kênh cùng lúc."
 }
